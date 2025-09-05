@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquarium Fish Food Information - Aquarium World</title>
+  <!-- FontAwesome (for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    /* Navbar CSS */
+    nav {
+      background-color: #0077b6;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar-brand {
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .navbar-brand:hover {
+      color: #ffdd00;
+    }
+
+    .navbar-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .nav-item {
+      margin: 0 10px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ffdd00;
+    }
+
+    #btn1 {
+      background: #0077ff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    #btn1:hover {
+      background: #ffc107;
+    }
+
+    header {
+      background-color: #3498db;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      color: #3498db;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    .tips {
+      background: #e3f2fd;
+      padding: 15px;
+      border-left: 5px solid #3498db;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:auto;">
+      <a href="index.html" class="navbar-brand">Aquarium</a>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a href=".index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contacts.html" class="nav-link">Contact Us</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="fishfood.html" class="nav-link">Fish Food</a></li>
+        <li class="nav-item"><i class="fa fa-shopping-cart text-white" style="font-size:20px; cursor:pointer;"></i></li>
+        <li class="nav-item"><a href="login.html"><button id="btn1">Login</button></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Aquarium World</h1>
+    <p>Your Gateway to the Underwater World</p>
+  </header>
+
+  <section>
+    <h2>Aquarium Fish Food Guide</h2>
+    <p>Feeding your fish properly is the key to keeping them happy and healthy. Here’s a simple guide for choosing and using fish food:</p>
+
+    <h3>Popular Types of Fish Food</h3>
+    <ul>
+      <li><strong>Flakes:</strong> Best for small to medium fish that eat from the surface.</li>
+      <li><strong>Pellets:</strong> Ideal for larger fish, available in floating or sinking varieties.</li>
+      <li><strong>Live/Frozen Food:</strong> Options like brine shrimp, bloodworms, and daphnia for added nutrition.</li>
+      <li><strong>Vegetable-Based Food:</strong> Perfect for herbivorous species like plecos and goldfish.</li>
+    </ul>
+
+    <div class="tips">
+      <h3>Feeding Tips</h3>
+      <p>✅ Feed 2-3 times a day in small amounts.<br>
+         ✅ Only give food your fish can finish in 2-3 minutes.<br>
+         ✅ Remove uneaten food to keep the water clean.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Aquarium World. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
